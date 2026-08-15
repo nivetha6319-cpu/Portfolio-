@@ -16,6 +16,6 @@ Enakku Web Development, AR, AI la interest. Hackathon projects pannuren.
 2. **Project 2** - Ithu la unnaoda vera project peru ezhudu
 
 ## Contact
-- Email: unmail@gmail.com
+- Email: nivetha6319@gmail.com
 - LinkedIn: linkedin.com/in/unprofile
-- GitHub: github.com/nivetha6319-cpurtfolio-
+- GitHub: github.com/nivetha6319-cpuprotfolio-
